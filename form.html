@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktek Form</title>
+</head>
+<body>
+    <h2>Form Pendaftaran SPMB</h2>
+    <form>
+        <table>
+            <tr>
+                <td><label for="nama">Nama Lengkap</label></td>
+                <td>:</td>
+                <td><input type="text" id="nama" required placeholder="Masukkan Nama"></td>
+            </tr>
+            <tr>
+                <td><label for="hp">No HP</label></td>
+                <td>:</td>
+                <td><input type="number" id="hp" placeholder="Masukkan No HP"></td>
+            </tr>
+            <tr>
+                <td><label for="lahir">Tanggal Lahir</label></td>
+                <td>:</td>
+                <td><input type="date" id="lahir"></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email</label></td>
+                <td>:</td>
+                <td><input type="email" id="email"></td>
+            </tr>
+            <tr>
+                <td><label for="password">Password</label></td>
+                <td>:</td>
+                <td><input type="password" id="password"></td>
+            </tr>
+            <tr>
+                <td><label>Jenis Kelamin</label></td>
+                <td>:</td>
+                <td>
+                    <input type="radio" name="jeniskelamin" value="L" id="laki">
+                    <label for="laki">Laki-laki</label>
+                    <input type="radio" name="jeniskelamin" value="P" id="perempuan">
+                    <label for="perempuan">Perempuan</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Sub Organ</label></td>
+                <td>:</td>
+                <td>
+                    <input type="checkbox" name="suborgan" value="MAC" id="mac">
+                    <label for="mac">MAC</label><br>
+                    <input type="checkbox" name="suborgan" value="Paskatema" id="paskatema">
+                    <label for="paskatema">Paskatema</label><br>
+                    <input type="checkbox" name="suborgan" value="Memo" id="memo">
+                    <label for="memo">Memo</label><br>
+                  <input type="checkbox" name="suborgan" value="Metic" id="metic">
+                    <label for="metic">Metic</label><br>
+                    <input type="checkbox" name="suborgan" value="Comet" id="comet">
+                    <label for="comet">Comet</label><br>
+                    <input type="checkbox" name="suborgan" value="IRC" id="irc">
+                    <label for="irc">IRC</label><br>
+                    <input type="checkbox" name="suborgan" value="Basket" id="basket">
+                    <label for="basket">Basket</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="jurusan">Jurusan</label></td>
+                <td>:</td>
+                <td>
+                    <select name="jurusan" id="jurusan">
+                        <option value="">Pilih Jurusan</option>
+                        <option value="rpl">RPL</option>
+                        <option value="tkj">TKJ</option>
+                        <option value="pg">PG</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="alamat">Alamat</label></td>
+                <td>:</td>
+                <td><textarea id="alamat" placeholder="Alamat"></textarea></td>
+            </tr>
+            <tr>
+                <td><label for="foto">Upload Foto</label></td>
+                <td>:</td>
+                <td><input type="file" id="foto"></td>
+            </tr>
+            <tr>
+                <td colspan="3"><button type="submit">Kirim</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
